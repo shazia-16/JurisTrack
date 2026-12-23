@@ -158,30 +158,7 @@ mysql -u root -p < juristrack-nextjs/database-schema.sql
 5. **Configure environment variables:**
 Create `.env.local` in `juristrack-nextjs/` directory with your database credentials.
 
-## Environment Variables
 
-Create a `.env.local` file in the `juristrack-nextjs/` directory:
-
-```env
-# Database Configuration
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_mysql_password
-DB_NAME=juristrack
-
-# Next.js Configuration
-NODE_ENV=development
-```
-
-Update the database credentials in `backend/server.js` to match your MySQL setup:
-
-```javascript
-const db = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "your_mysql_password",
-    database: "juristrack"
-});
 ```
 
 ## Database Setup
@@ -252,9 +229,7 @@ npm run build
 npm start
 ```
 
-## Screenshots
 
-*Add screenshots of your application here to showcase the UI and key features.*
 
 ## Future Improvements
 
